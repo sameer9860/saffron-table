@@ -1,5 +1,6 @@
 import Menu from "@/components/Menu";
 import Gallery from "@/components/Gallery";
+import Contact from "@/components/Contact";
 const whatsapp =
   "https://wa.me/977XXXXXXXXXX?text=" +
   encodeURIComponent("Namaste! I want to reserve a table.");
@@ -42,6 +43,7 @@ export default function Home() {
       </section>
       <Menu></Menu>
       <Gallery></Gallery>
+      <Contact></Contact>
     </main>
   );
 }

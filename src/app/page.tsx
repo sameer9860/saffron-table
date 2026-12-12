@@ -1,9 +1,11 @@
+import Menu from "@/components/Menu";
 const whatsapp =
   "https://wa.me/977XXXXXXXXXX?text=" +
   encodeURIComponent("Namaste! I want to reserve a table.");
 
 export default function Home() {
   return (
+  
     <main>
       <section className="flex min-h-svh flex-col justify-between bg-espresso px-6 py-8 text-cream md:px-16">
         <p className="font-display text-xl text-gold">The Saffron Table</p>
@@ -30,6 +32,7 @@ export default function Home() {
 
         <p>Open daily, 10 am to 9 pm (sample hours)</p>
       </section>
+      <Menu></Menu>
     </main>
   );
 }

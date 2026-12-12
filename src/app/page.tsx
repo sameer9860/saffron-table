@@ -1,6 +1,8 @@
 import Menu from "@/components/Menu";
 import Gallery from "@/components/Gallery";
 import Contact from "@/components/Contact";
+import Navbar from "@/components/Navbar";
+import Story from "@/components/Story";
 const whatsapp =
   "https://wa.me/977XXXXXXXXXX?text=" +
   encodeURIComponent("Namaste! I want to reserve a table.");
@@ -8,9 +10,9 @@ const whatsapp =
 export default function Home() {
   return (
     <main>
-      <section className="flex min-h-svh flex-col justify-between bg-espresso px-6 py-8 text-cream md:px-16">
-        <p className="font-display text-xl text-gold">The Saffron Table</p>
+      <Navbar></Navbar>
 
+      <section className="flex min-h-[85svh] flex-col justify-between bg-espresso px-6 py-8 text-cream md:px-16">
         <div className="max-w-2xl py-16">
           <h1 className="font-display text-4xl font-extrabold leading-tight md:text-6xl">
             Dinner worth staying for
@@ -41,9 +43,14 @@ export default function Home() {
 
         <p>Open daily, 10 am to 9 pm</p>
       </section>
+      
+      <Story></Story>
       <Menu></Menu>
       <Gallery></Gallery>
       <Contact></Contact>
+      <footer className="bg-espresso px-6 py-8 text-center text-cream">
+        Demo website. The Saffron Table is a fictional restaurant.
+      </footer>
     </main>
   );
 }

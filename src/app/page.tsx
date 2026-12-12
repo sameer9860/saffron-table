@@ -1,11 +1,11 @@
 import Menu from "@/components/Menu";
+import Gallery from "@/components/Gallery";
 const whatsapp =
   "https://wa.me/977XXXXXXXXXX?text=" +
   encodeURIComponent("Namaste! I want to reserve a table.");
 
 export default function Home() {
   return (
-  
     <main>
       <section className="flex min-h-svh flex-col justify-between bg-espresso px-6 py-8 text-cream md:px-16">
         <p className="font-display text-xl text-gold">The Saffron Table</p>
@@ -21,18 +21,27 @@ export default function Home() {
             Nepali favourites and modern plates, served warm.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
-            <a href={whatsapp} className="rounded-full bg-gold px-6 py-3 font-semibold text-espresso" target="_blank" rel="noopener noreferrer">
+            <a
+              href={whatsapp}
+              className="rounded-full bg-gold px-6 py-3 font-semibold text-espresso"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               Reserve on WhatsApp
             </a>
-            <a href="#menu" className="rounded-full border border-cream px-6 py-3" target="_blank" rel="noopener noreferrer">
+            <a
+              href="#menu"
+              className="rounded-full border border-cream px-6 py-3"
+            >
               See the menu
             </a>
           </div>
         </div>
 
-        <p>Open daily, 10 am to 9 pm (sample hours)</p>
+        <p>Open daily, 10 am to 9 pm</p>
       </section>
       <Menu></Menu>
+      <Gallery></Gallery>
     </main>
   );
 }

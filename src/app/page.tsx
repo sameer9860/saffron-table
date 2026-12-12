@@ -4,7 +4,7 @@ import Contact from "@/components/Contact";
 import Navbar from "@/components/Navbar";
 import Story from "@/components/Story";
 const whatsapp =
-  "https://wa.me/977XXXXXXXXXX?text=" +
+  "https://wa.me/9779860586914?text=" +
   encodeURIComponent("Namaste! I want to reserve a table.");
 
 export default function Home() {

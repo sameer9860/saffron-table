@@ -52,7 +52,6 @@ export default function Menu() {
         ))}
       </ul>
 
-      <p className="mt-4 text-sm">Sample dishes and prices.</p>
     </section>
   );
 }

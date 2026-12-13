@@ -1,6 +1,6 @@
 "use client";
 
-const phone = "9779860586914"; 
+const phone = "9779800000000"; 
 
 export default function Contact() {
   function reserve(e: React.FormEvent<HTMLFormElement>) {
@@ -20,11 +20,11 @@ Guests: ${data.get("guests")}`;
     <section id="contact" className="mx-auto grid max-w-7xl gap-10 px-6 py-16 md:grid-cols-2 md:px-16">
       <div>
         <h2 className="font-display text-3xl font-extrabold">Visit us</h2>
-        <p className="mt-4">Kathmandu</p>
+        <p className="mt-4">Dhading</p>
         <p>Open daily, 10 am to 9 pm</p>
         <iframe
-          title="Map of Kathmandu"
-          src="https://www.google.com/maps?q=Kathmandu&output=embed"
+          title="Map of Dhading"
+          src="https://www.google.com/maps?q=Dhading&output=embed"
           className="mt-4 h-110 w-full rounded-lg border-0 md:h-80"
           loading="lazy"
         />

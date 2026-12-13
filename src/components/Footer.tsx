@@ -46,16 +46,16 @@ export default async function Footer() {
         <div>
           <h2 className="font-display text-lg font-bold">Contact Us</h2>
           <address className="mt-4 space-y-3 text-sm not-italic text-cream/75">
-            <p>Kathmandu</p>
+            <p>Dhading</p>
             <p>Open daily, 10 am to 9 pm</p>
             <p>
               <a
-                href="https://wa.me/9779860586914"
+                href="https://wa.me/9779800000000"
                 target="_blank"
                 rel="noopener noreferrer"
                 className={linkClass}
               >
-                WhatsApp: +977 9860586914
+                WhatsApp: +977 9800000000
               </a>
             </p>
           </address>

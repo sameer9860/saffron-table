@@ -1,7 +1,7 @@
 import Image from "next/image";
 
 const whatsapp =
-  "https://wa.me/9779860586914?text=" +
+  "https://wa.me/9779800000000?text=" +
   encodeURIComponent("Namaste! I want to reserve a table.");
 
 export default function Hero() {

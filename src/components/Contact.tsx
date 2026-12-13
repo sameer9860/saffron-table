@@ -17,7 +17,7 @@ Guests: ${data.get("guests")}`;
   const field = "mt-1 w-full rounded-lg border border-espresso/40 bg-white p-3";
 
   return (
-    <section id="contact" className="mx-auto grid max-w-4xl gap-10 px-6 py-16 md:grid-cols-2">
+    <section id="contact" className="mx-auto grid max-w-7xl gap-10 px-6 py-16 md:grid-cols-2 md:px-16">
       <div>
         <h2 className="font-display text-3xl font-extrabold">Visit us</h2>
         <p className="mt-4">Kathmandu</p>
@@ -25,7 +25,7 @@ Guests: ${data.get("guests")}`;
         <iframe
           title="Map of Kathmandu"
           src="https://www.google.com/maps?q=Kathmandu&output=embed"
-          className="mt-4 h-64 w-full rounded-lg border-0"
+          className="mt-4 h-110 w-full rounded-lg border-0 md:h-80"
           loading="lazy"
         />
       </div>

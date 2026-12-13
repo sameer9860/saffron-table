@@ -20,8 +20,8 @@ Guests: ${data.get("guests")}`;
     <section id="contact" className="mx-auto grid max-w-4xl gap-10 px-6 py-16 md:grid-cols-2">
       <div>
         <h2 className="font-display text-3xl font-extrabold">Visit us</h2>
-        <p className="mt-4">Kathmandu (sample location)</p>
-        <p>Open daily, 10 am to 9 pm (sample hours)</p>
+        <p className="mt-4">Kathmandu</p>
+        <p>Open daily, 10 am to 9 pm</p>
         <iframe
           title="Map of Kathmandu"
           src="https://www.google.com/maps?q=Kathmandu&output=embed"

@@ -11,9 +11,9 @@ const photos = [
 
 export default function Gallery() {
   return (
-    <section id="gallery" className="mx-auto max-w-4xl px-6 py-16">
+    <section id="gallery" className="mx-auto max-w-7xl px-6 py-16 md:px-16">
       <h2 className="font-display text-3xl font-extrabold">From our kitchen</h2>
-      <div className="mt-6 grid grid-cols-2 gap-3 md:grid-cols-3">
+      <div className="mt-6 grid grid-cols-2 gap-3 md:grid-cols-3 xl:grid-cols-6">
         {photos.map((photo) => (
           <div key={photo.file} className="relative aspect-square overflow-hidden rounded-lg">
             <Image

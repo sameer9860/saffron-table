@@ -1,8 +1,5 @@
 import Image from "next/image";
-
-const whatsapp =
-  "https://wa.me/9779800000000?text=" +
-  encodeURIComponent("Namaste! I want to reserve a table.");
+import { restaurant } from "@/lib/restaurant";
 
 export default function Hero() {
   return (
@@ -10,32 +7,34 @@ export default function Hero() {
       <div className="mx-auto grid min-h-[85svh] max-w-7xl items-center gap-12 px-6 py-12 md:grid-cols-2 md:px-16 md:py-16">
         <div className="max-w-xl">
           <h1 className="font-display text-4xl font-extrabold leading-tight md:text-6xl">
-            Dinner worth staying for
+            Good food, your way
           </h1>
           <p lang="ne" className="mt-4 text-xl text-gold">
-            स्वादिलो खाना, आफ्नोपनको साथ
+            स्वादिलो खाना, आफ्नै तरिकाले
           </p>
           <p className="mt-4 max-w-md text-lg text-cream/85">
-            Nepali favourites and modern plates, served warm.
+            Visit us in Nilkantha for dine-in, drive-through, or delivery.
           </p>
           <div className="mt-8 flex flex-wrap gap-4">
             <a
-              href={whatsapp}
+              href={restaurant.whatsappUrl}
               className="rounded-full bg-gold px-6 py-3 font-semibold text-espresso transition-colors hover:bg-gold/90 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold"
               target="_blank"
               rel="noopener noreferrer"
             >
-              Reserve on WhatsApp
+              Message us on WhatsApp
             </a>
             <a
-              href="#menu"
+              href={restaurant.mapsUrl}
               className="rounded-full border border-cream/70 px-6 py-3 transition-colors hover:bg-cream/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold"
+              target="_blank"
+              rel="noopener noreferrer"
             >
-              See the menu
+              Get directions
             </a>
           </div>
           <p className="mt-10 text-sm text-cream/70">
-            Open daily, 10 am to 9 pm
+            Closes at {restaurant.closingTime}
           </p>
         </div>
 
@@ -55,8 +54,8 @@ export default function Hero() {
             />
           </div>
           <div className="absolute bottom-5 left-5 rounded-xl bg-gold px-5 py-3 text-espresso shadow-lg">
-            <p className="font-display text-sm font-bold">Made fresh daily</p>
-            <p className="text-sm">A little taste of Nepal</p>
+            <p className="font-display text-sm font-bold">Fizi Food and Restaurant</p>
+            <p className="text-sm">Visit us in Nilkantha</p>
           </div>
         </div>
       </div>

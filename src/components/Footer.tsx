@@ -1,4 +1,5 @@
 import { cacheLife } from "next/cache";
+import { restaurant } from "@/lib/restaurant";
 
 const linkClass =
   "transition-colors hover:text-gold focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold";
@@ -17,19 +18,19 @@ export default async function Footer() {
       <div className="mx-auto grid max-w-7xl gap-10 px-6 py-12 sm:grid-cols-2 md:px-16 lg:grid-cols-4">
         <div>
           <a href="#" className="font-display text-xl font-bold text-gold">
-            The Saffron Table
+            {restaurant.name}
           </a>
           <p className="mt-4 max-w-xs text-sm leading-6 text-cream/75">
-            Nepali favourites and modern plates, served warm.
+            Good food and convenient service in Nilkantha.
           </p>
         </div>
 
         <div>
           <h2 className="font-display text-lg font-bold">Services</h2>
           <ul className="mt-4 space-y-3 text-sm text-cream/75">
-            <li><a href="#menu" className={linkClass}>Nepali favourites</a></li>
-            <li><a href="#menu" className={linkClass}>Momos and starters</a></li>
-            <li><a href="#contact" className={linkClass}>Table reservations</a></li>
+            {restaurant.services.map((service) => (
+              <li key={service}><a href="#contact" className={linkClass}>{service}</a></li>
+            ))}
           </ul>
         </div>
 
@@ -46,16 +47,28 @@ export default async function Footer() {
         <div>
           <h2 className="font-display text-lg font-bold">Contact Us</h2>
           <address className="mt-4 space-y-3 text-sm not-italic text-cream/75">
-            <p>Dhading</p>
-            <p>Open daily, 10 am to 9 pm</p>
+            <p>
+              <a href={restaurant.mapsUrl} target="_blank" rel="noopener noreferrer" className={linkClass}>
+                {restaurant.location}
+              </a>
+            </p>
+            <p>Closes at {restaurant.closingTime}</p>
             <p>
               <a
-                href="https://wa.me/9779800000000"
+                href={restaurant.phoneLink}
+                className={linkClass}
+              >
+                Call: {restaurant.phone}
+              </a>
+            </p>
+            <p>
+              <a
+                href={restaurant.whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 className={linkClass}
               >
-                WhatsApp: +977 9800000000
+                Message us on WhatsApp
               </a>
             </p>
           </address>
@@ -63,7 +76,7 @@ export default async function Footer() {
       </div>
       <div className="border-t border-cream/15 px-6 py-5 text-center text-xs text-cream/60">
         <div className="mx-auto grid max-w-7xl gap-2 md:grid-cols-2 md:items-center md:px-10 md:text-left">
-          <p>Copyright © {copyrightYear} The Saffron Table. All rights reserved.</p>
+          <p>Copyright © {copyrightYear} {restaurant.name}. All rights reserved.</p>
           <p className="md:text-right">
             Developed by{" "}
             <a

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Martel, Mukta } from "next/font/google";
+import { restaurant } from "@/lib/restaurant";
 import "./globals.css";
 
 const martel = Martel({
@@ -15,8 +16,8 @@ const mukta = Mukta({
 });
 
 export const metadata: Metadata = {
-  title: "The Saffron Table",
-  description: "Demo restaurant website",
+  title: restaurant.name,
+  description: `${restaurant.name} in Nilkantha, offering dine-in, drive-through, and delivery.`,
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import { restaurant } from "@/lib/restaurant";
 
 const links = ["story", "menu", "gallery", "contact"];
 
@@ -9,7 +10,7 @@ export default function Navbar() {
   return (
     <header className="sticky top-0 z-10 bg-espresso text-cream">
       <nav aria-label="Main navigation" className="flex flex-wrap items-center justify-between px-6 py-4 md:px-16">
-        <a href="#" className="font-display text-xl text-gold">The Saffron Table</a>
+        <a href="#" className="font-display text-xl text-gold">{restaurant.name}</a>
         <button
           type="button"
           className="rounded p-2 text-gold hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold md:hidden"

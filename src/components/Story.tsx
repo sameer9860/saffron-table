@@ -1,3 +1,5 @@
+import { restaurant } from "@/lib/restaurant";
+
 export default function Story() {
   return (
     <section
@@ -6,8 +8,8 @@ export default function Story() {
     >
       <h2 className="font-display text-3xl font-extrabold">Our story</h2>
       <p className="text-lg md:max-w-3xl">
-        The Saffron Table is a place to slow down and share a meal. We cook
-        familiar Nepali favourites and a few modern plates for families and friends.
+        {restaurant.name} welcomes guests in Nilkantha, with dine-in,
+        drive-through, and delivery options.
       </p>
     </section>
   );
